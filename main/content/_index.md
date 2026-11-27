@@ -28,24 +28,21 @@ sections:
     content: |-
       ## Dates for your diary 🗓️
 
-      - **Monday 2nd November:** Curriculum Overviews will be issued
-      - **Monday 2nd November:** Poppy collection starts today
-      - **Monday 2nd November:** School photographer in school to take individual, sibling and class photographs
-      - **Wednesday 4th November:** NHS Flu Vaccinations for children in P1-P7
-      - **Thursday 5th November:** P7 Small Schools Netball Tournament at Berwickshire High School
-      - **Friday 13th November:** BBC Children in Need Day
-      - **Monday 16th to Friday 20th November:** Reading Schools Week
-      - **Monday 16th to Friday 20th November:** Enrolment week for ELC, Primary 1, Placement requests and deferred entry to Primary 1
-      - **Friday 20th November:** Primary 7 residential payment due today
+      - **Sunday 29th November:** Christmas Light Switch On at the clock tower – carols from 3.00pm, lights on at 4.00pm
       - **Monday 30th November:** School closed – St Andrews Day holiday
       - **Tuesday 1st December:** School closed – Eyemouth Learning Community casual holiday
-      - **Thursday 3rd December:** P1 and P7 Dental health screening
-      - **Tuesday 15th December:** Christmas lunch
-      - **Wednesday 16th December:** Christmas Show 1.30pm – 2.30pm
-      - **Thursday 17th December:** Christmas Show 6.00pm – 7.00pm
-      - **Tuesday 22nd December:** Church Service 9.30am – 10.30am
-      - **Wednesday 23rd December:** Last day of term for Christmas holidays
-      - **Wednesday 6th January 2027:** School open to all staff and pupils
+      - **Wednesday 2nd December:** P3 & P4 Cycle Skills
+      - **Thursday 3rd December:** P3 & P4 Cycle Skills
+      - **Thursday 3rd December:** P1 and P7 Dental Inspections
+      - **Wednesday 9th December:** Last day to order Christmas Lunch on ParentPay
+      - **Tuesday 15th December:** Christmas Lunch – pupils can wear something Christmassy
+      - **Wednesday 16th December:** School Play 1.30pm
+      - **Thursday 17th December:** School Play 6.00pm – please bring pupils for 5.30pm
+      - **Friday 18th December:** P6/7 Christmas Party 9am – 11am
+      - **Monday 21st December:** P4/5 Christmas Party 8.45am – 10.45am
+      - **Monday 21st December:** P1-3 Christmas Party 1pm – 3pm
+      - **Tuesday 22nd December:** Ayton Church Service 9.30am – all welcome
+      - **Wednesday 6th January 2027:** Pupils and staff resume
   - type: text
     content: >-
       ## School timings 🕣

@@ -1,7 +1,7 @@
 ---
 title: December 2026 Newsletter
 author: Louise McAskill
-publishDate: 2026-11-27T12:00:00.000Z
+publishDate: 2026-11-27T09:00:00.000Z
 type: news
 ---
 

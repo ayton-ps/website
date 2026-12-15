@@ -73,7 +73,7 @@
     </main>
     <footer id="footer">
       <ul class="icon-links">
-        {{ range .Site.Data.footer.icon_links -}}
+        {{ range hugo.Data.footer.icon_links -}}
           <li><a href="{{ .link | safeURL }}" title="{{ .title }}" {{ if strings.HasPrefix .link "http" }} target="_blank" rel="noopener"{{ end }}><img src="{{ (resources.GetMatch .icon | resources.Fingerprint "md5").RelPermalink }}"></a></li>
         {{- end }}
       </ul>

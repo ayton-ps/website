@@ -1,5 +1,5 @@
 baseURL = 'https://ninjas.aytonprimary.com'
-languageCode = 'en-gb'
+locale = 'en-gb'
 title = 'Digital Ninjas'
 disableKinds = ["taxonomy", "home"]
 disableHugoGeneratorInject = true

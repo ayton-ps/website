@@ -1,5 +1,5 @@
 baseURL = 'https://aytonprimary.com'
-languageCode = 'en-gb'
+locale = 'en-gb'
 disableHugoGeneratorInject = true
 title = 'Ayton Primary School'
 disableKinds = ['taxonomy']

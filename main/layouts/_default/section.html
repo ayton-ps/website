@@ -1,1 +1,13 @@
-{{ define "empty" }}{{ end }}
+{{/*
+  Sections whose _index.md has `type: page` (so the CMS lists them as editable
+  pages) land here rather than in a layout folder named after the section, so
+  pick up a per-section list from partials/section/<section>.html when one exists.
+*/}}
+{{ define "main" }}
+  {{- $list := printf "section/%s.html" .Section -}}
+  {{- if templates.Exists (printf "_partials/%s" $list) -}}
+    {{ partial $list . }}
+  {{- else -}}
+    {{ .Content }}
+  {{- end }}
+{{ end }}
